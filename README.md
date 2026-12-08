@@ -134,3 +134,9 @@ Borrás Rocher, F. (2026). *OráculoEIR* (v1.0.0) [Software]. https://github.com
 ## Licencia
 
 Código: MIT. Véase [LICENSE](LICENSE). Las preguntas oficiales pertenecen a su fuente (Ministerio de Sanidad) y se reproducen citándola.
+
+### Preguntas con el criterio cambiado y alegaciones (`data/notas.json`)
+
+Algunas respuestas oficiales eran correctas en su año, pero las guías, las taxonomías o las normas han cambiado. `scripts/eir_vigencia.py` (paso `vigencia` de Actions) revisa todas las preguntas oficiales con IA en dos pasadas: un revisor marca las que cree desactualizadas y otro, independiente, intenta defender la respuesta oficial. Lo marcado se verifica después una a una antes de pasar a `data/notas.json`. Es una criba, no una revisión completa.
+
+Las notas viven en `data/notas.json`, que se edita a mano: id de la pregunta, `estado` (`desactualizada`, `discutible` o `alegacion`), `nota` para el estudiante, `opcion_actual`, `origen`, `revisada` y `aviso` (enlace a la incidencia). La app muestra la nota al corregir la pregunta y la tiene en cuenta en «¿Por qué? (IA)», pero **nunca cambia la respuesta oficial**, que es la que se puntuó. Las alegaciones que lleguen por «Avisar de un error» se añaden aquí.
