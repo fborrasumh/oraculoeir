@@ -122,7 +122,6 @@ python3 tests/smoke_test.py        # app completa en Chromium con IA simulada
 ## Autoría
 
 - Fernando Borrás Rocher (Universidad Miguel Hernández de Elche) · ORCID [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573)
-- Concepción Carratalá-Munuera (Universidad Miguel Hernández de Elche) · ORCID [0000-0002-1303-6294](https://orcid.org/0000-0002-1303-6294)
 
 Basada en OráculoMIR, adaptada al examen EIR.
 
@@ -130,7 +129,7 @@ Fuente de las preguntas oficiales: cuadernos de examen y plantillas definitivas 
 
 ## Cómo citar
 
-Borrás Rocher, F., y Carratalá-Munuera, C. (2026). *OráculoEIR* (v1.0.0) [Software]. https://github.com/fborrasumh/oraculoeir (DOI en trámite)
+Borrás Rocher, F. (2026). *OráculoEIR* (v1.0.0) [Software]. https://github.com/fborrasumh/oraculoeir (DOI en trámite)
 
 ## Licencia
 
